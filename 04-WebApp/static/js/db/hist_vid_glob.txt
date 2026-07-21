@@ -1,0 +1,8 @@
+EMOTION,VALUE
+Angry,52
+Disgust,13
+Fear,50
+Happy,382
+Sad,400
+Surprise,49
+Neutral,1309
